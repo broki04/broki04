@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hej, jestem Mateusz
 
-<!--
-**broki04/broki04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Front-end Developer (React, TypeScript, SCSS)  
+🚀 Tworzę nowoczesne aplikacje webowe  
 
-Here are some ideas to get you started:
+## 🧰 Tech Stack
+![My Skills](https://skillicons.dev/icons?i=react,ts,js,html,css,sass,tailwind,php,mysql,git,github,vscode)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projekty
+- 🔗 Portfolio: [Kliknij tutaj](https://broki04.github.io/brokos-dev/#)
+- 🔗 Repo: [Kliknij tutaj](https://github.com/broki04/brokos-dev)
+
+## 📫 Kontakt
+- Email: mateusz.brokos1@gmail.com
